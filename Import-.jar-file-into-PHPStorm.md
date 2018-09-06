@@ -4,4 +4,4 @@ Please import .jar file into your PHPStorm:
 Selecet file and then click on Ok:
 ![](http://uupload.ir/files/ttnc_untitled1.jpg)
 After that your theme is like this: 
-![](http://uupload.ir/files/ysqm_untitled.png)
+![](http://uupload.ir/files/pf1y_untitled.png)
